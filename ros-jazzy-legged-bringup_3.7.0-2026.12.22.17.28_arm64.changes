@@ -1,0 +1,24 @@
+Format: 1.8
+Date: Mon, 02 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-legged-bringup
+Binary: ros-jazzy-legged-bringup
+Built-For-Profiles: noudeb
+Architecture: arm64
+Version: 3.7.0-2026.12.22.17.28
+Distribution: noble
+Urgency: high
+Maintainer: Qiayuan Liao <liaoqiayuan@gmail.com>
+Changed-By: Qiayuan Liao <liaoqiayuan@gmail.com>
+Description:
+ ros-jazzy-legged-bringup - Shared launch utilities for legged robots
+Changes:
+ ros-jazzy-legged-bringup (3.7.0-2026.12.22.17.28) noble; urgency=high
+Checksums-Sha1:
+ bccf3ca1da8099f81e0784d891616f01d9f364b8 9517 ros-jazzy-legged-bringup_3.7.0-2026.12.22.17.28_arm64.buildinfo
+ 5b28f52adea2705f958709dccde7541cc34ab4e9 7332 ros-jazzy-legged-bringup_3.7.0-2026.12.22.17.28_arm64.deb
+Checksums-Sha256:
+ ae553a1ef68762647c963a126279029307f99fb7ecaf1b5584ba38c9634934e8 9517 ros-jazzy-legged-bringup_3.7.0-2026.12.22.17.28_arm64.buildinfo
+ 378ba3f127efe606ecc8ec63e255ba49d0b6f13f3614112d6da55e7afc4a0b06 7332 ros-jazzy-legged-bringup_3.7.0-2026.12.22.17.28_arm64.deb
+Files:
+ 942576658afe9adae25edefd803f5a35 9517 misc optional ros-jazzy-legged-bringup_3.7.0-2026.12.22.17.28_arm64.buildinfo
+ 021fa54cc424c35dd3e66fd22aaa8058 7332 misc optional ros-jazzy-legged-bringup_3.7.0-2026.12.22.17.28_arm64.deb

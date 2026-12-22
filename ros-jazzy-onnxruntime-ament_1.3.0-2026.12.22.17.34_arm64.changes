@@ -1,0 +1,27 @@
+Format: 1.8
+Date: Thu, 05 Mar 2026 00:00:00 -0000
+Source: ros-jazzy-onnxruntime-ament
+Binary: ros-jazzy-onnxruntime-ament
+Built-For-Profiles: noudeb
+Architecture: arm64
+Version: 1.3.0-2026.12.22.17.34
+Distribution: noble
+Urgency: high
+Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
+Changed-By: Qiayuan Liao <liaoqiayuan@gamil.com>
+Description:
+ ros-jazzy-onnxruntime-ament - Model of legged robot
+Changes:
+ ros-jazzy-onnxruntime-ament (1.3.0-2026.12.22.17.34) noble; urgency=high
+ .
+   * Set FETCHCONTENT_FULLY_DISCONNECTED to OFF for Ubuntu 24.04 compatibility
+   * Contributors: qiayuanl
+Checksums-Sha1:
+ 7b2f95cf81e8b9c9f57553189ce4c0acc38f494b 9934 ros-jazzy-onnxruntime-ament_1.3.0-2026.12.22.17.34_arm64.buildinfo
+ ab37660ba56a24af5828f02ddd4de1caa5d3c2ad 4187976 ros-jazzy-onnxruntime-ament_1.3.0-2026.12.22.17.34_arm64.deb
+Checksums-Sha256:
+ 7d3e310754e90abfe7d6a3d7b971251d716a9a28258bf8025374e1485a403d71 9934 ros-jazzy-onnxruntime-ament_1.3.0-2026.12.22.17.34_arm64.buildinfo
+ c55b2d04e18fa2d251127d9762b0c61ebb747373741bf4ddf95176e1143112b7 4187976 ros-jazzy-onnxruntime-ament_1.3.0-2026.12.22.17.34_arm64.deb
+Files:
+ d8c0d119971576d1fdd056c6ecb72e64 9934 misc optional ros-jazzy-onnxruntime-ament_1.3.0-2026.12.22.17.34_arm64.buildinfo
+ c3497b4dd6c10db3ef320c60f94f061f 4187976 misc optional ros-jazzy-onnxruntime-ament_1.3.0-2026.12.22.17.34_arm64.deb
