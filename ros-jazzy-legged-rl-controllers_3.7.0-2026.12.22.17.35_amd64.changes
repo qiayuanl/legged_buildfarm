@@ -1,0 +1,42 @@
+Format: 1.8
+Date: Mon, 02 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-legged-rl-controllers
+Binary: ros-jazzy-legged-rl-controllers
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 3.7.0-2026.12.22.17.35
+Distribution: noble
+Urgency: high
+Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
+Changed-By: Qiayuan Liao <liaoqiayuan@gamil.com>
+Description:
+ ros-jazzy-legged-rl-controllers - Model of legged robot
+Changes:
+ ros-jazzy-legged-rl-controllers (3.7.0-2026.12.22.17.35) noble; urgency=high
+ .
+   * Add policy.threads and pluggable inference backends with TensorRT
+     policy.threads sets ONNX Runtime's intra-op threads, default 1 (the calling thread). Workers sleep between runs
+     instead of spinning. On the G1's Orin NX, 4 threads take the encoder + decoder tick from 3.0 ms to 1.5 ms.
+     OnnxPolicy uses the first installed legged::InferenceBackend plugin whose init() succeeds on the machine, after
+     checking its outputs against ONNX Runtime on a random input, and logs the choice. Without a plugin nothing changes.
+     legged_rl_tensorrt runs the policies on an NVIDIA GPU with FP32 engines (TF32 off), mapped host buffers and a CUDA
+     graph: 0.92 ms per encoder + decoder tick on the Orin NX. It loads TensorRT at run time and links the CUDA runtime
+     statically, so its deb depends on no NVIDIA package, and a machine without TensorRT or a GPU stays on the CPU.
+     Engines are built ahead, about 45 s on the Orin NX, with ros2 run legged_rl_tensorrt build_engine <model.onnx> ...,
+     next to the models and keyed by model, GPU and TensorRT version; a missing engine fails configure with that command.
+     OnnxPolicy's constructor and layout change, so dependent packages must be rebuilt.
+     Co-Authored-By: Claude Opus 5.5 <mailto:noreply@anthropic.com>
+     Claude-Session: https://claude.ai/code/session_01A2pd46YwYV5pUbH2WJmrKG
+   * Contributors: qiayuanl
+Checksums-Sha1:
+ aa4302648c45e1ef7c5a64c232d65b614e2c105f 5303402 ros-jazzy-legged-rl-controllers-dbgsym_3.7.0-2026.12.22.17.35_amd64.ddeb
+ 8c80ac98efd098f916f40bd267bd1f6c1ff7785c 32651 ros-jazzy-legged-rl-controllers_3.7.0-2026.12.22.17.35_amd64.buildinfo
+ 51dcf368fe5dadf5e9b400b1e43cf0f29a032d47 232282 ros-jazzy-legged-rl-controllers_3.7.0-2026.12.22.17.35_amd64.deb
+Checksums-Sha256:
+ 3553db5ba86568b1bed7394fc3501d4ffba07c7967bf27382c6341cb20e7a0da 5303402 ros-jazzy-legged-rl-controllers-dbgsym_3.7.0-2026.12.22.17.35_amd64.ddeb
+ 61d9a6fc0a5b67ec17c87fbf0e232f0bf08d9b2e9b3d8a36182eaf975e7dbe96 32651 ros-jazzy-legged-rl-controllers_3.7.0-2026.12.22.17.35_amd64.buildinfo
+ ef7321791fffff7b4270a23b4b0f0dd36818eab27a4f1315ef4631712847f5e6 232282 ros-jazzy-legged-rl-controllers_3.7.0-2026.12.22.17.35_amd64.deb
+Files:
+ 558705cff51ec98090e25b9d8027a21f 5303402 debug optional ros-jazzy-legged-rl-controllers-dbgsym_3.7.0-2026.12.22.17.35_amd64.ddeb
+ 011767a911fce60baccab606712ca1bd 32651 misc optional ros-jazzy-legged-rl-controllers_3.7.0-2026.12.22.17.35_amd64.buildinfo
+ 79e50ae8f3e475ceb3af6e43802cbefa 232282 misc optional ros-jazzy-legged-rl-controllers_3.7.0-2026.12.22.17.35_amd64.deb

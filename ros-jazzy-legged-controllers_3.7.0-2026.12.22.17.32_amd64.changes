@@ -1,0 +1,27 @@
+Format: 1.8
+Date: Mon, 02 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-legged-controllers
+Binary: ros-jazzy-legged-controllers
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 3.7.0-2026.12.22.17.32
+Distribution: noble
+Urgency: high
+Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
+Changed-By: Qiayuan Liao <liaoqiayuan@gamil.com>
+Description:
+ ros-jazzy-legged-controllers - Model of legged robot
+Changes:
+ ros-jazzy-legged-controllers (3.7.0-2026.12.22.17.32) noble; urgency=high
+Checksums-Sha1:
+ 6a51c7525871e81a7554e2efe0de6b338d53e91f 7203418 ros-jazzy-legged-controllers-dbgsym_3.7.0-2026.12.22.17.32_amd64.ddeb
+ 7b489a57a3816b900f27de27ae05f59063fb6230 28222 ros-jazzy-legged-controllers_3.7.0-2026.12.22.17.32_amd64.buildinfo
+ 9d79555e49ffd4a6f5f93164fa8a25e10a131c85 230690 ros-jazzy-legged-controllers_3.7.0-2026.12.22.17.32_amd64.deb
+Checksums-Sha256:
+ 91d25a649bd91b0d70642b0fe57270df06fc01b582474c8690ef0aed14f942c6 7203418 ros-jazzy-legged-controllers-dbgsym_3.7.0-2026.12.22.17.32_amd64.ddeb
+ d5d54084835f053bfc6d2729b66c3f6c0083d5a742fd570f679f8dc9de6cacac 28222 ros-jazzy-legged-controllers_3.7.0-2026.12.22.17.32_amd64.buildinfo
+ 5f94301ac5ebfe887dbfa86a1807e3d796842ea0af665ee87290e45d3b6332e6 230690 ros-jazzy-legged-controllers_3.7.0-2026.12.22.17.32_amd64.deb
+Files:
+ b69728a808b1db7a19074c5ad33f92f6 7203418 debug optional ros-jazzy-legged-controllers-dbgsym_3.7.0-2026.12.22.17.32_amd64.ddeb
+ 533239d5f462d1a264ba8a27a4450c34 28222 misc optional ros-jazzy-legged-controllers_3.7.0-2026.12.22.17.32_amd64.buildinfo
+ 77e6acfa99ea4b475aa187b50e6b0fd8 230690 misc optional ros-jazzy-legged-controllers_3.7.0-2026.12.22.17.32_amd64.deb

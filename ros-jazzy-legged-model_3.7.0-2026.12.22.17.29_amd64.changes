@@ -1,0 +1,27 @@
+Format: 1.8
+Date: Mon, 02 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-legged-model
+Binary: ros-jazzy-legged-model
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 3.7.0-2026.12.22.17.29
+Distribution: noble
+Urgency: high
+Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
+Changed-By: Qiayuan Liao <liaoqiayuan@gamil.com>
+Description:
+ ros-jazzy-legged-model - Model of legged robot
+Changes:
+ ros-jazzy-legged-model (3.7.0-2026.12.22.17.29) noble; urgency=high
+Checksums-Sha1:
+ c63c707904bfa78a29d9d6df47a907a4585dcb97 10959320 ros-jazzy-legged-model-dbgsym_3.7.0-2026.12.22.17.29_amd64.ddeb
+ 35c706d299d52eb743f2d7c68bb3ba1f4da0ffe6 19520 ros-jazzy-legged-model_3.7.0-2026.12.22.17.29_amd64.buildinfo
+ df83dfa4240a3c1f4e8bf9478375360bf7c6ffd2 95680 ros-jazzy-legged-model_3.7.0-2026.12.22.17.29_amd64.deb
+Checksums-Sha256:
+ 7e017246f2ed9f4254057871ac353a0a36d41ebbda2a84a7c50c88a4876eb17d 10959320 ros-jazzy-legged-model-dbgsym_3.7.0-2026.12.22.17.29_amd64.ddeb
+ c8684a63dd7d1e9a95d01a1dde3fa58c03d0f1308883b859e53c4f73c29f592d 19520 ros-jazzy-legged-model_3.7.0-2026.12.22.17.29_amd64.buildinfo
+ 21f77f9bd8bf4b57bea8525fe4d370bf3ab7654b34b9358326a849e2b3ec52e4 95680 ros-jazzy-legged-model_3.7.0-2026.12.22.17.29_amd64.deb
+Files:
+ 6ba8f8f98e632b50a93896e2ba0cd6ef 10959320 debug optional ros-jazzy-legged-model-dbgsym_3.7.0-2026.12.22.17.29_amd64.ddeb
+ b5850ebe8cc0604979e7b09fb499c532 19520 misc optional ros-jazzy-legged-model_3.7.0-2026.12.22.17.29_amd64.buildinfo
+ 7f855bc94e5b57cfa3a8a0c35ad2b519 95680 misc optional ros-jazzy-legged-model_3.7.0-2026.12.22.17.29_amd64.deb

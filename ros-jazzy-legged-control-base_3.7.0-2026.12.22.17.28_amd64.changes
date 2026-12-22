@@ -1,0 +1,24 @@
+Format: 1.8
+Date: Mon, 02 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-legged-control-base
+Binary: ros-jazzy-legged-control-base
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 3.7.0-2026.12.22.17.28
+Distribution: noble
+Urgency: high
+Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
+Changed-By: Qiayuan Liao <liaoqiayuan@gamil.com>
+Description:
+ ros-jazzy-legged-control-base - A package includes basic functionalities for legged_control.
+Changes:
+ ros-jazzy-legged-control-base (3.7.0-2026.12.22.17.28) noble; urgency=high
+Checksums-Sha1:
+ 96c2142e95921f4c0ba5006624736200119a8727 9578 ros-jazzy-legged-control-base_3.7.0-2026.12.22.17.28_amd64.buildinfo
+ 5db731380eb5d68012ee4359b009ed871efd6017 5520 ros-jazzy-legged-control-base_3.7.0-2026.12.22.17.28_amd64.deb
+Checksums-Sha256:
+ bb1f751d3f9fe8aa9cd798c3342884702f64dedf4004a8f641432d2e7be21a3c 9578 ros-jazzy-legged-control-base_3.7.0-2026.12.22.17.28_amd64.buildinfo
+ bf05d71c8f9a80d14a9b7bd6a069cac3decd0d7afb772dff9fed8dfa35200b2e 5520 ros-jazzy-legged-control-base_3.7.0-2026.12.22.17.28_amd64.deb
+Files:
+ 731f97affc1fbe7bfcc481e7bbd5b75f 9578 misc optional ros-jazzy-legged-control-base_3.7.0-2026.12.22.17.28_amd64.buildinfo
+ 372d7d4a3d22eb6c6ceab05418382c64 5520 misc optional ros-jazzy-legged-control-base_3.7.0-2026.12.22.17.28_amd64.deb

@@ -1,0 +1,27 @@
+Format: 1.8
+Date: Mon, 02 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-legged-estimation
+Binary: ros-jazzy-legged-estimation
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 3.7.0-2026.12.22.17.31
+Distribution: noble
+Urgency: high
+Maintainer: Qiayuan Liao <liaoqiayuan@gamil.com>
+Changed-By: Qiayuan Liao <liaoqiayuan@gamil.com>
+Description:
+ ros-jazzy-legged-estimation - State estimation of legged robot
+Changes:
+ ros-jazzy-legged-estimation (3.7.0-2026.12.22.17.31) noble; urgency=high
+Checksums-Sha1:
+ cb0eac432af8523e0255d5130e39a2916b811a3f 4077786 ros-jazzy-legged-estimation-dbgsym_3.7.0-2026.12.22.17.31_amd64.ddeb
+ 4b12ae4d256571a09c6c8c7bcfea049ca210f4a2 19614 ros-jazzy-legged-estimation_3.7.0-2026.12.22.17.31_amd64.buildinfo
+ b43c83c54f7a8849079965f83c34e101424c36f1 63030 ros-jazzy-legged-estimation_3.7.0-2026.12.22.17.31_amd64.deb
+Checksums-Sha256:
+ 3e2cd8274328a6d9b3c8e8a8526b2ddbc317b18f32454f1d99e2b9d2c17a19d1 4077786 ros-jazzy-legged-estimation-dbgsym_3.7.0-2026.12.22.17.31_amd64.ddeb
+ d7b6bb5895f26f32f9104ed7e6d4401a1cb088ed7a18cfe27c170bcd0165b84f 19614 ros-jazzy-legged-estimation_3.7.0-2026.12.22.17.31_amd64.buildinfo
+ 939819d3fe61850e426031eb11a1c3a3d5950d8ff7461a929bbb6a11ee260a92 63030 ros-jazzy-legged-estimation_3.7.0-2026.12.22.17.31_amd64.deb
+Files:
+ f24d988f4de05b4ac465045231e2c3c5 4077786 debug optional ros-jazzy-legged-estimation-dbgsym_3.7.0-2026.12.22.17.31_amd64.ddeb
+ dc65987ecf23e8b944363abc496d6b15 19614 misc optional ros-jazzy-legged-estimation_3.7.0-2026.12.22.17.31_amd64.buildinfo
+ f9cab29b8ec0cc360cddb3c7ece2004b 63030 misc optional ros-jazzy-legged-estimation_3.7.0-2026.12.22.17.31_amd64.deb
